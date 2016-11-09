@@ -10,7 +10,6 @@ Nov 06, 2016
 * Other Personal Info
 * Credit Score
 * Credit History (the amount of credit you have been granted)
-* 
 
 ## Loan Page - Subsections for 1. Next Action and 2. History
 
