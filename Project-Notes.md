@@ -1,8 +1,11 @@
 Nov 06, 2016
 
-# Pages Needed for Users:
+# Application 
 
-## Application Page
+## Index 
+
+- Request Loan
+- [$5] [Request Loan]
 
 ## My Account Page
 
@@ -11,13 +14,33 @@ Nov 06, 2016
 * Credit Score
 * Credit History (the amount of credit you have been granted)
 
-## Loan Page - Subsections for 1. Next Action and 2. History
+## Loan
+
+### Next Action 
+
+- No Payments
+
+- Next Payment: $2 23:59PM EST 1/1/2017
+
+- Overdue Payment: $2
+
+
+### History
 
 * Loan Disbursed or Rejected
 * Show Total Amount Owed
 * Show next payment amount and when it is due
 
-## The Ledger Page - CSV
+## Ledger - CSV
+
+
+```
+1234124321341,UID1,UID2,4
+```
+
+* Loan Disbursed or Rejected
+* Show Total Amount Owed
+* Show next payment amount and when it is due
 
 * Just records each payment transaction
 * Need date, amount paid and from/to whom paid
